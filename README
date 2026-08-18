@@ -1,0 +1,22 @@
+# Amazing Flappy Bird 🐦
+
+A 2D Flappy Bird remake built in C++ using the SFML (Simple and Fast Multimedia Library).
+
+## 👥 Team & Credits
+This project was developed as a team effort.
+* **Team Members:**
+  * [Kenzi Ahmed]
+  * [Mariam Mahmoud]
+  * [Maya Kamal]
+  * [Maya Sherif]
+  * [Lydia Sameh]
+  * [Jody Amr]
+
+## 🛠️ My Contributions
+* **Custom Character Mechanics:** Designed and implemented unique bird character mechanics and behaviors across all game levels.
+* **Physics Engine & Logic:** Programmed the game physics, gravity, jump mechanics, and collision detection timesteps.
+
+## 🚀 Built With
+* C++
+* SFML Library
+* CMake
